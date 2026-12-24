@@ -1,16 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-03",
-   "video": "auto-emojimath-dusk.mp4",
-   "test": "emojimath",
-   "theme": "dusk",
-   "slot": "2026-11-03T20",
-   "mediaId": "18107804870363166",
-   "permalink": "https://www.instagram.com/reel/DfSRr0DgoRv/",
-   "posted": "2026-11-03T16:09:59.302Z"
-  },
-  {
    "date": "2026-11-04",
    "video": "auto-math-ink.mp4",
    "test": "math",
@@ -1997,6 +1987,16 @@
    "mediaId": "17894938068622293",
    "permalink": "https://www.instagram.com/reel/DhUvRsYTYcg/",
    "posted": "2026-12-24T08:09:15.792Z"
+  },
+  {
+   "date": "2026-12-24",
+   "video": "auto-oddone-candy.mp4",
+   "test": "oddone",
+   "theme": "candy",
+   "slot": "2026-12-24T16",
+   "mediaId": "18116431265183210",
+   "permalink": "https://www.instagram.com/reel/DhVKuoGsFTR/",
+   "posted": "2026-12-24T12:09:39.185Z"
   }
  ],
  "tournament": null,
