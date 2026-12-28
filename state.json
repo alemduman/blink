@@ -2,16 +2,6 @@
  "history": [
   {
    "date": "2026-11-08",
-   "video": "auto-sudoku-lemon.mp4",
-   "test": "sudoku",
-   "theme": "lemon",
-   "slot": "2026-11-08T12",
-   "mediaId": "17998981626057470",
-   "permalink": "https://www.instagram.com/reel/DfeSvfwFdKF/",
-   "posted": "2026-11-08T08:09:54.841Z"
-  },
-  {
-   "date": "2026-11-08",
    "video": "auto-shadeorder-ink.mp4",
    "test": "shadeorder",
    "theme": "ink",
@@ -1997,6 +1987,16 @@
    "mediaId": "18029029373715865",
    "permalink": "https://www.instagram.com/reel/DhfCdNqzC6c/",
    "posted": "2026-12-28T08:09:46.793Z"
+  },
+  {
+   "date": "2026-12-28",
+   "video": "auto-shadeorder-matcha.mp4",
+   "test": "shadeorder",
+   "theme": "matcha",
+   "slot": "2026-12-28T16",
+   "mediaId": "17921750724556243",
+   "permalink": "https://www.instagram.com/reel/Dhfd8iSBWXs/",
+   "posted": "2026-12-28T12:09:59.717Z"
   }
  ],
  "tournament": null,
