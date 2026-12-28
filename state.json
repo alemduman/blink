@@ -2,16 +2,6 @@
  "history": [
   {
    "date": "2026-11-08",
-   "video": "auto-shadeorder-ink.mp4",
-   "test": "shadeorder",
-   "theme": "ink",
-   "slot": "2026-11-08T16",
-   "mediaId": "18128718859903488",
-   "permalink": "https://www.instagram.com/reel/DfeuMAiFVyp/",
-   "posted": "2026-11-08T12:09:51.968Z"
-  },
-  {
-   "date": "2026-11-08",
    "video": "auto-words-matcha.mp4",
    "test": "words",
    "theme": "matcha",
@@ -1997,6 +1987,16 @@
    "mediaId": "17921750724556243",
    "permalink": "https://www.instagram.com/reel/Dhfd8iSBWXs/",
    "posted": "2026-12-28T12:09:59.717Z"
+  },
+  {
+   "date": "2026-12-28",
+   "video": "auto-illusion-ink.mp4",
+   "test": "illusion",
+   "theme": "ink",
+   "slot": "2026-12-28T18",
+   "mediaId": "17963408832322073",
+   "permalink": "https://www.instagram.com/reel/Dhfr1UssxNv/",
+   "posted": "2026-12-28T14:11:02.670Z"
   }
  ],
  "tournament": null,
